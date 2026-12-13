@@ -1,0 +1,501 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #222831;
+    color: white;
+    text-decoration: none;
+}
+
+.header {
+    width: 100%;
+    height: 100px;
+}
+
+.nav {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 20px;
+}
+
+.company {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.nav ul {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+}
+
+.main {
+    width: 100%;
+    height: 720px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-arrow {
+    width: 25%;
+    height: 50%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.left-main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.left-main-text {
+    width: 80%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: left;
+    font-size: 95px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+
+.text1 {
+    color: white;
+}
+
+.text2 {
+    color: #00ADB5;
+}
+
+.left-main-buttons {
+    width: 80%;
+    height: 40%;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+button {
+    width: auto;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    border: 0px solid;
+    border-radius: 60px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.button1 {
+    width: 90px;
+    background-color: #00ADB5;
+}
+
+.button2 {
+    width: 140px;
+    background-color: #393E46;
+}
+
+.button3 {
+    width: 90px;
+    background-color: #00ADB5;
+}
+
+.button4 {
+    width: 90px;
+    background-color: #393E46;
+}
+
+.button5 {
+    width: 140px;
+    background-color: #393E46;
+}
+
+.button6 {
+    width: 140px;
+    background-color: #00ADB5;
+}
+
+.button1:hover {
+    background-color: #008188;
+}
+
+.button2:hover {
+    background-color: #636c7a;
+}
+
+.button1:active {
+    background-color: #00a0a8;
+}
+
+.button2:active {
+    background-color: #4f5661;
+}
+
+.button {
+    width: 96px;
+    height: 102px;
+    display: flex;
+    align-self: center;
+    justify-content: center;
+    font-size: 45px;
+    text-align: center;
+    border: none;
+    border-radius: 0px;
+    background-color: #393E46;
+}
+
+.button:hover {
+    background-color: #636c7a;
+}
+
+.button:active {
+    background-color: #4f5661;
+}
+
+.right-main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img {
+    max-width: 100%;
+    max-height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-self: center;
+    /* MARGIN: 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999px */
+}
+
+
+
+.filler {
+    width: 100%;
+    height: 100px;
+}
+
+
+
+.main-abt {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+}
+
+.upper-abt {
+    width: 100%;
+    height: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-items: flex-end;
+    align-items: flex-start;
+}
+
+.center-abt {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.left-main-abt {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.center-left-abt {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+span {
+    color: #00ADB5;
+}
+
+.text1-abt {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-self: flex-start;
+    align-self: center;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 70px;
+}
+
+.text2-abt {
+    width: 90%;
+    justify-self: flex-start;
+    align-self: center;
+}
+
+.text2-abt {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-align: left;
+    display: flex;
+    justify-content: center;
+}
+
+.bottom-left-abt {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.right-main-abt {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    /* MARGIN: 1000000000000000000000000000000000000000000000000000000000000000000000000 */
+}
+
+
+
+
+
+.main-works {
+    width: 100%;
+    height: 800px;
+    background-image: url(img/Works-Background.png);
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    padding: 100px;
+    background-position: center;
+}
+
+.center-works {
+    height: 40%;
+    width: 100%;
+    background: transparent;
+}
+
+.upper-center-works {
+    width: 60%;
+    height: 100%;
+    background: transparent;
+}
+
+.text-works {
+    width: 100%;
+    height: 50%;
+    background: transparent;
+}
+
+.text-works pre {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 70px;
+    background: transparent;
+}
+
+.button-works {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background: transparent;
+}
+
+.bottom-center-works {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    padding: 60px;
+    background: transparent;
+    /* MARGIN: 9999999999999999999999999999999999999999999999 */
+}
+
+
+
+
+
+
+
+.main-contact {
+    width: 100%;
+    height: 920px;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+}
+
+.upper-contact {
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.bottom-contact {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.left-contact {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+}
+
+.text-contact {
+    font-size: 70px;
+}
+
+.text-contact pre {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.right-contact {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    font-size: 25px;
+}
+
+.boxes-contact {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.boxes-contact input {
+    width: 100%;
+    height: 75%;
+    border: 0px solid;
+    border-radius: 10px;
+    background-color: #393E46;
+    padding: 10px;
+    font-size: 17px;
+}
+
+.message-contact input {
+    width: 100%;
+    height: 250px;
+    border: 0px solid;
+    border-radius: 10px;
+    background-color: #393E46;
+    padding: 10px;
+    font-size: 17px;
+}
+
+.button-contact {
+    height: 25%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.name-contact {
+    width: 33%;
+}
+
+.email-contact {
+    width: 33%;
+}
+
+
+
+
+.nav-end {
+    width: 100%;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.nav-end div {
+    padding: 10px;
+}
+
+.text-end {
+    width: 40%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    font-size: 20px;
+}
+
+.button-end {
+    width: 30%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.button-end button {
+    width: 120px;
+    height: 40px;
+    font-size: 20px;
+    border: 0px solid;
+    border-radius: 10px;
+    background-color: #1a1c1f;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    justify-self: center;
+    gap: 10px;
+}
+
+.pwie-end {
+    width: 70%;
+    height: 100%;
+}
+
+.pwie-end a {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+/* YA ZACONCHIL ETO 🥳🥳🥳*/
